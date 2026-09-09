@@ -2,10 +2,6 @@
 
 I try to build cool random things and have worked at a few cool places
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jordanblum1&theme=solarized)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jordanblum1&theme=solarized&utcOffset=-4)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jordanblum1&theme=solarized)
-
 <!--
 **jordanblum1/jordanblum1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
